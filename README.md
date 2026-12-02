@@ -74,9 +74,6 @@ Estou em transição para o mundo dos dados, onde pretendo aplicar minha lógica
 ### 📌 Commit Streak
 [![GitHub Streak](https://streak-stats.demolab.com?user=Anna-Clara-DS&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
-### 📌 Activity Graph
-[![Anna's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Anna-Clara-DS&theme=tokyo-night)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
 ---
 <p align="left">
     <a href="https://www.youtube.com/@Anna-Clara-DS?sub_confirmation=1">
