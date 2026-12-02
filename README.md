@@ -228,7 +228,7 @@ Estou em transição para o mundo dos dados, onde pretendo aplicar minha lógica
 
 
 ## 📫 Connect with Me
-<a href="https://www.linkedin.com/in/gabriela-marculino-297493164/](https://www.linkedin.com/in/anna-clara-d-silva-67a054339/" target="_blank">
+<a href="https://www.linkedin.com/in/anna-clara-d-silva-67a054339/" target="_blank">
   <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:annaclaradsilva19@gmail.com">
